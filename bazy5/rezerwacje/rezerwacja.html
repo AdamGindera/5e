@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biuro turystyczne</title>
+    <link rel="stylesheet" href="styl.css">
+    <script src="skrypt.js" defer></script>
+
+</head>
+<body>
+    <header>
+        <h1>Rezerwacja wycieczek</h1>
+    </header>
+    <main>
+        <nav>
+            <button type="submit" id="participant">Uczestnik</button>
+            <button type="submit" id="reservation">Rezerwacja</button>
+        </nav>
+
+        <section class="first">
+            <h2>Dane klienta</h2>
+            <img src="osoba.png" alt="Klient"><br>
+            <label for="imię">Imię: </label><br>
+            <input type="text" name="imię" id="imię"><br>
+            <label for="nazwisko">Nazwisko: </label><br>
+            <input type="text" name="nazwisko" id="nazwisko"><br>
+            <p><a href="wycieczki.html">Do strony głównej</a></p><br>
+        </section>
+        
+        <section class="second">
+            <h2>Dane rezerwacji</h2>
+            <span id="backwards"> << </span>
+            <img src="1.jpg" alt="wyciezka" id="img">
+            <span id="forward"> >> </span>
+            <h4 id="city">Barcelona</h4>
+            <label for="">Liczba osób: </label>
+            <input type="number" name="" id="" min="1" max="4" value="2" disabled><br>
+            
+            <label for="">Miejsce wylotu: </label>
+            <select name="" id="" disabled="disabled">
+                <option value="Warszawa">Warszawa</option>
+                <option value="Kraków">Kraków</option>
+                <option value="Wrocław">Wrocław</option>
+            </select>
+
+            <input type="radio" name="" id="" checked disabled>
+            <label for="">Śniadanie</label><br>
+            <input type="radio" name="" id="" disabled>
+            <label for="">Śniadania i obiadokolacje </label><br>
+            <input type="radio" name="" id="" disabled>
+            <label for="">All inclusive</label>
+            <button type="button">Sprawdź cenę</button>
+        </section>
+
+        <aside>
+            <img src="1.jpg" alt="wycieczki">
+            <img src="2.jpg" alt="wycieczki">
+            <img src="3.jpg" alt="wycieczki">
+            <img src="1.jpg" alt="wycieczki">
+            <img src="2.jpg" alt="wycieczki">
+            <img src="3.jpg" alt="wycieczki">
+            <img src="1.jpg" alt="wycieczki">
+            <img src="2.jpg" alt="wycieczki">
+            <img src="3.jpg" alt="wycieczki">
+        </aside>
+    </main>
+
+
+    <footer>
+        <p>Autor strony: <em> 219382193123</em></p>
+    </footer>
+    
+</body>
+</html>

@@ -1,11 +1,29 @@
 <?php
 $link = new mysqli("localhost", "root", "", "przewozy");
 
+$exercise_g = $_GET['exercise-id'] ?? NULL;
+
+if ($exercise_g) {
+    $sql = "DELETE FROM zadania
+        WHERE id_zadania = $exercise_g";
+    $result = $link->query($sql);
+}
+
+$exercise_f = $_POST['exercise'] ?? NULL;
+$date_f = $_POST['date'] ?? NULL;
+
+if ($exercise_f && $date_f ){
+    $sql = "INSERT INTO zadania (zadanie, data, osoba_id)
+        VALUES('$exercise_f', '$date_f', 1)";
+    $result = $link->query($sql);
+    header('location:przewozy.php');
+}
+
+
 $sql = "SELECT id_zadania, zadanie, data
 FROM zadania";
 $result = $link->query($sql);
 $exercises = $result->fetch_all(1);
-
 
 ?>
 <!DOCTYPE html>

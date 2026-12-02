@@ -1,0 +1,75 @@
+* {
+    font-family: Garamond;
+    color: white;
+    margin: 0;
+}
+
+header {
+    background-color: indigo;
+    text-align: center;
+    padding: 2px;
+}
+
+.left, .right {
+    background-color: indigo;
+    height: 600px;
+    width: 20%;
+}
+
+.mid {
+    background-color: black;
+    height: 600px;
+    overflow: scroll;
+    width: 60%;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.left, .mid, .right {
+    width: 100%;
+}
+
+@media (min-width: 801px) {
+    main {
+        flex-direction: row;
+    }
+
+    .left, .right {
+        width: 20%;
+    }
+
+    .mid {
+        width: 60%;
+    }
+}
+footer {
+    background-color: indigo;
+    height: 150px;
+}
+
+li {
+    padding: 5px;
+}
+
+.nr {
+    border-radius: 50%;
+    padding: 5px;
+    background-color: tomato;
+}
+
+input {
+    margin: 10px;
+    color: indigo;
+}
+
+.game {
+    display: inline-block;
+    text-align: center;
+    padding: 3px;
+}
+
+

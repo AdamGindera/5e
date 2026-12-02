@@ -1,0 +1,67 @@
+body {
+    font-family: cursive;
+    background-color: #4682B4;
+}
+
+header, footer {
+    background-color: #0F0F64;
+    color: white;
+    text-align: center;
+    padding: 3px;
+}
+
+img {
+    width: 150px;
+    padding: 2px;
+}
+
+h4 {
+    text-align: center;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    background-color: #12538A;
+
+}
+
+.class {
+    background-color: #2B6BA0;
+    color: white;
+    width: 150px;
+    height: 150px;
+    margin: 10px;
+    padding: 5px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 5px black;
+    display: inline-block;
+    vertical-align: top;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 20% 80%;
+    grid-template-areas: 'aside first'
+                'aside second' ;
+    grid-template-rows: 250px 250px;
+}
+
+aside {
+    grid-area: aside;
+}
+
+.first {
+    grid-area: first;
+}
+
+.second {
+    grid-area: second;
+}
+
+.first, .second {
+    overflow: auto;
+}

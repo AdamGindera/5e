@@ -1,0 +1,23 @@
+aside {
+    width: 30%;
+    height: 100vh;
+    background-color: green;
+}
+
+main {
+    background-color: rgb(129, 177, 194);
+    width: 70%;
+}
+
+.data {
+    background-color: white;
+    border: 2px solid black;
+    box-shadow: 2px 2px 5px grey;
+    width: 300px;
+    display: inline-block;
+    vertical-align: auto;
+}
+
+body {
+    display: flex;
+}
